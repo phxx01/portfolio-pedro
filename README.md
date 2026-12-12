@@ -12,11 +12,9 @@ portfolio-pedro/
 ├── js/
 │   └── main.js                # Menu mobile, alternância de tema e navegação ativa
 ├── img/
-│   ├── avatar-pedro.jpg       # Retrato editorial provisório (troque pela sua foto)
-│   ├── projeto-techstore.jpg  # Projeto 01 — TechStore (JDBC + Threads)
-│   ├── projeto-automacao.jpg  # Projeto 02 — Pipeline de Automação Audiovisual
-│   ├── projeto-elevador-3d.jpg# Projeto 03 — Simulador 3D Procedural (Blender/Python)
-│   └── projeto-realtime.jpg   # Projeto 04 — Painel Interativo Real-Time (Socket.IO)
+│   ├── foto-pedro.webp        # Foto de perfil
+│   ├── projeto-techstore.jpg  # Projeto — TechStore (JDBC + Threads)
+│   └── projeto-realtime.jpg   # Projeto — Painel Interativo Real-Time (Socket.IO)
 └── README.md
 ```
 
