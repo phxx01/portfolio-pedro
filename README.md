@@ -39,9 +39,9 @@ portfolio-pedro/
 1. Crie um repositório **Público** no GitHub (por exemplo, `portfolio-pedro`).
 2. Na pasta do projeto, conecte e envie os arquivos:
    ```bash
-   git remote add origin https://github.com/SEU-USUARIO/portfolio-pedro.git
+   git remote add origin https://github.com/phxx01/portfolio-pedro.git
    git push -u origin main
    ```
 3. No GitHub, acesse **Settings → Pages**.
 4. Em **Build and deployment**, selecione **Deploy from a branch**, escolha a branch `main` e a pasta `/ (root)`, e clique em **Save**.
-5. Aguarde cerca de 1 minuto e teste a URL gerada (`https://SEU-USUARIO.github.io/portfolio-pedro/`) em uma **janela anônima**.
+5. Aguarde cerca de 1 minuto e teste a URL gerada (`https://phxx01.github.io/portfolio-pedro/`) em uma **janela anônima**.
