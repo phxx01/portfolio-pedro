@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal de Pedro Henrique Pereira Damacena — Estudante de Análise e Desenvolvimento de Sistemas no IFTM, com foco em Banco de Dados e Estruturas de Dados.">
+  <meta name="author" content="Pedro Henrique Pereira Damacena">
+  <title>Pedro Henrique — Portfólio | ADS · IFTM</title>
+
+  <!-- Tipografia Editorial: Instrument Serif + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Biblioteca de Ícones Vetoriais: Phosphor Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+
+  <!-- Folha de Estilos Externa (CSS3 Puro) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <!-- ==================== CABEÇALHO E NAVEGAÇÃO ==================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Pedro Henrique — Voltar ao início">
+        <span class="brand-mark">PH.</span>
+        <span class="brand-meta">ADS · IFTM</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link"><span class="nav-index">00</span>Início</a></li>
+          <li><a href="#sobre" class="nav-link"><span class="nav-index">01</span>Sobre</a></li>
+          <li><a href="#habilidades" class="nav-link"><span class="nav-index">02</span>Habilidades</a></li>
+          <li><a href="#projetos" class="nav-link"><span class="nav-index">03</span>Projetos</a></li>
+          <li><a href="#contato" class="nav-link"><span class="nav-index">04</span>Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar contraste entre modo escuro e modo claro"
+          title="Alternar tema (Escuro / Claro)"
+        >
+          <i class="ph ph-sun" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <i class="ph ph-list" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+  <main id="conteudo">
+
+    <!-- ==================== 00. APRESENTAÇÃO (HERO) ==================== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="container">
+        <div class="hero-topbar anim-enter">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>IFTM · Campus Paracatu — Análise e Desenvolvimento de Sistemas</span>
+          </div>
+          <p class="hero-query" aria-label="Consulta SQL ilustrativa">
+            <i class="ph ph-terminal" aria-hidden="true"></i>
+            <code>SELECT foco FROM dev WHERE nome = 'Pedro';</code><span class="cursor" aria-hidden="true"></span>
+          </p>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow anim-enter delay-1">PORTFÓLIO TÉCNICO · EDIÇÃO 2026</p>
+
+            <h1 id="hero-titulo" class="hero-title anim-enter delay-2">
+              Pedro Henrique<br>
+              <em>Pereira Damacena</em>
+            </h1>
+
+            <p class="hero-lead anim-enter delay-3">
+              Estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> com foco em
+              <strong>Banco de Dados</strong> e <strong>Estruturas de Dados</strong>. Construo sistemas
+              consistentes, concorrentes e bem modelados — do esquema relacional à interface.
+            </p>
+
+            <div class="hero-cta anim-enter delay-4">
+              <a href="#projetos" class="btn btn-primary">
+                <span>Explorar Projetos</span>
+                <i class="ph ph-arrow-down-right" aria-hidden="true"></i>
+              </a>
+              <a href="#contato" class="btn btn-secondary">
+                <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+                <span>Entrar em Contato</span>
+              </a>
+            </div>
+          </div>
+
+          <!--
+            COMO TROCAR PELA SUA FOTO REAL DEPOIS:
+            1. Salve sua foto na pasta img/ com o nome: foto-pedro.jpg (tudo minúsculo)
+            2. Troque src="img/avatar-pedro.png" abaixo para src="img/foto-pedro.jpg"
+          -->
+          <figure class="hero-portrait anim-enter delay-3">
+            <div class="portrait-frame">
+              <img
+                src="img/avatar-pedro.jpg"
+                alt="Retrato editorial minimalista em preto e branco representando Pedro Henrique Pereira Damacena, estudante de Análise e Desenvolvimento de Sistemas"
+                width="600"
+                height="800"
+              >
+            </div>
+            <figcaption class="portrait-caption">
+              <span>FIG. 00 — PEDRO HENRIQUE</span>
+              <span>DB · ESTRUTURAS</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-specs anim-enter delay-4" aria-label="Resumo técnico">
+          <div class="spec-item">
+            <span class="spec-label">ESPECIALIDADE</span>
+            <span class="spec-value">Banco de Dados &amp; Estruturas de Dados</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">FORMAÇÃO</span>
+            <span class="spec-value">Tecnólogo em ADS — IFTM</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">STACK PRINCIPAL</span>
+            <span class="spec-value">Java · C · SQL/SQLite · Python · Web</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01. SOBRE MIM ==================== -->
+    <section id="sobre" class="section" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">01</span>
+            <span class="section-tag">PERFIL &amp; TRAJETÓRIA</span>
+          </div>
+          <h2 id="sobre-titulo" class="section-title">Sobre Mim</h2>
+        </header>
+
+        <div class="about-grid">
+          <blockquote class="about-quote reveal">
+            <p>
+              “Dados bem modelados e estruturas bem escolhidas são a fundação silenciosa de qualquer
+              software confiável.”
+            </p>
+          </blockquote>
+
+          <div class="about-body reveal">
+            <p>
+              Sou <strong>Pedro Henrique Pereira Damacena</strong>, graduando em
+              <strong>Análise e Desenvolvimento de Sistemas</strong> pelo
+              <strong>Instituto Federal do Triângulo Mineiro (IFTM — Campus Paracatu)</strong>.
+              Minha curiosidade em tecnologia começa por baixo do capô: entender como os dados são
+              armazenados, indexados, sincronizados e recuperados com integridade.
+            </p>
+            <p>
+              Tenho interesse especial em <strong>Banco de Dados Relacionais</strong> (modelagem, SQL,
+              restrições de integridade, transações e JDBC) e em <strong>Estruturas de Dados</strong>
+              (filas, concorrência, eficiência algorítmica e programação em C e Java). Além dos estudos
+              acadêmicos, exploro automação com Python, pipelines audiovisuais programáticos, hardware
+              de alto desempenho e jogos competitivos.
+            </p>
+            <p>
+              Meu objetivo profissional é atuar no desenvolvimento <strong>Back-End e Engenharia de Dados</strong>,
+              projetando arquiteturas claras, escaláveis e resilientes.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-pillars reveal">
+          <article class="pillar-card">
+            <i class="ph ph-graduation-cap" aria-hidden="true"></i>
+            <h3>Formação Acadêmica</h3>
+            <p>Análise e Desenvolvimento de Sistemas no IFTM — foco em fundamentos de computação, POO, banco de dados e engenharia de software.</p>
+          </article>
+
+          <article class="pillar-card">
+            <i class="ph ph-database" aria-hidden="true"></i>
+            <h3>Banco de Dados</h3>
+            <p>Modelagem relacional, consultas SQL, integridade referencial com chaves estrangeiras, SQLite, JDBC e transações concorrentes.</p>
+          </article>
+
+          <article class="pillar-card">
+            <i class="ph ph-graph" aria-hidden="true"></i>
+            <h3>Estruturas de Dados</h3>
+            <p>Estudo de estruturas clássicas, filas compartilhadas seguras para threads, complexidade de algoritmos e controle de memória em C e Java.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02. HABILIDADES (SKILLS) ==================== -->
+    <section id="habilidades" class="section" aria-labelledby="habilidades-titulo">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">02</span>
+            <span class="section-tag">COMPETÊNCIAS TÉCNICAS</span>
+          </div>
+          <h2 id="habilidades-titulo" class="section-title">Habilidades</h2>
+        </header>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <i class="ph ph-database" aria-hidden="true"></i>
+              <span class="skill-index">01</span>
+            </div>
+            <h3>Banco de Dados</h3>
+            <p>Modelagem de esquemas relacionais, persistência segura e controle transacional.</p>
+            <ul class="skill-tags">
+              <li><i class="ph ph-table" aria-hidden="true"></i>SQL (DDL &amp; DML)</li>
+              <li><i class="ph ph-hard-drives" aria-hidden="true"></i>SQLite</li>
+              <li><i class="ph ph-plugs-connected" aria-hidden="true"></i>Java JDBC</li>
+              <li><i class="ph ph-key" aria-hidden="true"></i>Padrão DAO</li>
+              <li><i class="ph ph-shield-check" aria-hidden="true"></i>Transações ACID</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <i class="ph ph-tree-structure" aria-hidden="true"></i>
+              <span class="skill-index">02</span>
+            </div>
+            <h3>Estruturas &amp; Back-End</h3>
+            <p>Lógica de baixo nível, orientação a objetos e processamento paralelo seguro.</p>
+            <ul class="skill-tags">
+              <li><i class="ph ph-coffee" aria-hidden="true"></i>Java (POO)</li>
+              <li><i class="ph ph-cpu" aria-hidden="true"></i>Linguagem C</li>
+              <li><i class="ph ph-git-fork" aria-hidden="true"></i>Threads &amp; Concorrência</li>
+              <li><i class="ph ph-queue" aria-hidden="true"></i>Filas &amp; Estruturas</li>
+              <li><i class="ph ph-brackets-curly" aria-hidden="true"></i>Node.js &amp; Express</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <i class="ph ph-browsers" aria-hidden="true"></i>
+              <span class="skill-index">03</span>
+            </div>
+            <h3>Desenvolvimento Web</h3>
+            <p>Interfaces semânticas, responsivas e orientadas a eventos em tempo real.</p>
+            <ul class="skill-tags">
+              <li><i class="ph ph-file-html" aria-hidden="true"></i>HTML5 Semântico</li>
+              <li><i class="ph ph-file-css" aria-hidden="true"></i>CSS3 (Grid &amp; Flexbox)</li>
+              <li><i class="ph ph-file-js" aria-hidden="true"></i>JavaScript</li>
+              <li><i class="ph ph-code" aria-hidden="true"></i>TypeScript</li>
+              <li><i class="ph ph-broadcast" aria-hidden="true"></i>Socket.IO</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <i class="ph ph-terminal-window" aria-hidden="true"></i>
+              <span class="skill-index">04</span>
+            </div>
+            <h3>Automação &amp; Ferramentas</h3>
+            <p>Fluxos programáticos, versionamento limpo e engenharia de mídia automatizada.</p>
+            <ul class="skill-tags">
+              <li><i class="ph ph-code-block" aria-hidden="true"></i>Python</li>
+              <li><i class="ph ph-git-branch" aria-hidden="true"></i>Git &amp; GitHub</li>
+              <li><i class="ph ph-wrench" aria-hidden="true"></i>IntelliJ &amp; VS Code</li>
+              <li><i class="ph ph-film-strip" aria-hidden="true"></i>FFmpeg &amp; Remotion</li>
+              <li><i class="ph ph-cube" aria-hidden="true"></i>Blender Python API</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. PORTFÓLIO (PROJETOS) ==================== -->
+    <section id="projetos" class="section" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">03</span>
+            <span class="section-tag">TRABALHOS SELECIONADOS · 04 PROJETOS</span>
+          </div>
+          <h2 id="projetos-titulo" class="section-title">Portfólio</h2>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- Projeto 01 -->
+          <article class="project-card reveal">
+            <div class="project-topbar">
+              <span class="project-num">01</span>
+              <span class="project-category">BACK-END · BANCO DE DADOS · IFTM</span>
+            </div>
+
+            <div class="project-media">
+              <img
+                src="img/projeto-techstore.jpg"
+                alt="Captura técnica em preto e branco do sistema TechStore exibindo logs de threads concorrentes em Java e diagrama relacional SQLite das tabelas produtos e pedidos"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3>TechStore — Sistema Concorrente (JDBC + Threads)</h3>
+              <p>
+                Backend de e-commerce desenvolvido para a disciplina de POO no IFTM. Implementa CRUD
+                completo em SQLite via JDBC com padrão DAO, fila compartilhada (<code>FilaPedidos</code>)
+                consumida por 3 threads trabalhadoras (<code>Runnable</code>), auditoria em paralelo e
+                blocos <code>synchronized</code> para impedir condições de corrida no estoque.
+              </p>
+
+              <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                <li>Java</li>
+                <li>JDBC</li>
+                <li>SQLite</li>
+                <li>Threads</li>
+                <li>SQL</li>
+              </ul>
+
+              <div class="project-links">
+                <!-- Substitua o # pelo link do repositório assim que publicar no GitHub -->
+                <a href="#contato" class="project-link">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i>
+                  <span>Repositório em breve</span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 02 -->
+          <article class="project-card reveal">
+            <div class="project-topbar">
+              <span class="project-num">02</span>
+              <span class="project-category">AUTOMAÇÃO · PIPELINE DE MÍDIA</span>
+            </div>
+
+            <div class="project-media">
+              <img
+                src="img/projeto-automacao.jpg"
+                alt="Interface monocromática do pipeline automatizado de produção audiovisual mostrando linha do tempo de áudio, nós JSON para TTS, SFX e FFmpeg e prévia vertical 9:16"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3>Pipeline Automatizado de Vídeo &amp; Áudio</h3>
+              <p>
+                Arquitetura de automação ponta a ponta para produção de vídeos em alta definição
+                (1080×1920): roteiros estruturados em JSON, síntese de voz neural via API, geração
+                procedural de efeitos sonoros em Python, mascote vetorial articulado em React/TypeScript
+                (Remotion) e renderização via FFmpeg.
+              </p>
+
+              <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                <li>TypeScript</li>
+                <li>React / Remotion</li>
+                <li>Python</li>
+                <li>FFmpeg</li>
+                <li>JSON</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="#contato" class="project-link">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i>
+                  <span>Repositório em breve</span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 03 -->
+          <article class="project-card reveal">
+            <div class="project-topbar">
+              <span class="project-num">03</span>
+              <span class="project-category">PYTHON · COMPUTAÇÃO GRÁFICA 3D</span>
+            </div>
+
+            <div class="project-media">
+              <img
+                src="img/projeto-elevador-3d.jpg"
+                alt="Visualização técnica em wireframe preto e branco de mecanismo 3D de freio de emergência e regulador centrífugo de elevador modelado via Python no Blender"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3>Simulador 3D Procedural — Mecânica de Elevadores</h3>
+              <p>
+                Scripts em Python integrados à API do Blender para modelagem e animação 3D procedural
+                de sistemas de segurança mecânica (regulador centrífugo e freio de emergência de Elisha
+                Otis), combinados com narração neural, sound design sintético e composição automatizada
+                de legendas sincronizadas.
+              </p>
+
+              <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                <li>Python</li>
+                <li>Blender API</li>
+                <li>FFmpeg</li>
+                <li>TTS Neural</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="#contato" class="project-link">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i>
+                  <span>Repositório em breve</span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 04 -->
+          <article class="project-card reveal">
+            <div class="project-topbar">
+              <span class="project-num">04</span>
+              <span class="project-category">WEB REAL-TIME · EVENT-DRIVEN</span>
+            </div>
+
+            <div class="project-media">
+              <img
+                src="img/projeto-realtime.jpg"
+                alt="Painel web minimalista em preto e branco exibindo eventos WebSocket em tempo real, barras de pontuação dinâmicas e telemetria Socket.IO"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3>Painel Interativo Real-Time (Node.js + Socket.IO)</h3>
+              <p>
+                Aplicação web orientada a eventos em tempo real desenvolvida com servidor Node.js,
+                Express e WebSockets via Socket.IO. Processa eventos instantâneos de transmissões ao vivo,
+                atualizando placares dinâmicos, animações CSS e fila de efeitos sonoros diretamente no
+                navegador com baixa latência.
+              </p>
+
+              <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Socket.IO</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="#contato" class="project-link">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i>
+                  <span>Repositório em breve</span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. CONTATO ==================== -->
+    <section id="contato" class="section section-contact" aria-labelledby="contato-titulo">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">04</span>
+            <span class="section-tag">CANAL DIRETO &amp; REDES</span>
+          </div>
+          <h2 id="contato-titulo" class="section-title">Contato</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              Aberto a oportunidades de estágio, projetos acadêmicos, colaborações em
+              <strong>Banco de Dados</strong>, <strong>Estruturas de Dados</strong> e desenvolvimento
+              <strong>Back-End</strong>.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:pedrohpereirad@gmail.com" class="contact-row">
+                  <span class="contact-row-left">
+                    <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+                    <span>
+                      <small>E-MAIL</small>
+                      <strong>pedrohpereirad@gmail.com</strong>
+                    </span>
+                  </span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://instagram.com/ph._pereira"
+                  class="contact-row"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-row-left">
+                    <i class="ph ph-instagram-logo" aria-hidden="true"></i>
+                    <span>
+                      <small>INSTAGRAM</small>
+                      <strong>@ph._pereira</strong>
+                    </span>
+                  </span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </li>
+
+              <li>
+                <!-- TROQUE SEU-USUARIO pelo seu nome de usuário do GitHub -->
+                <a
+                  href="https://github.com/SEU-USUARIO"
+                  class="contact-row"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-row-left">
+                    <i class="ph ph-github-logo" aria-hidden="true"></i>
+                    <span>
+                      <small>GITHUB</small>
+                      <strong>github.com/SEU-USUARIO</strong>
+                    </span>
+                  </span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </li>
+
+              <li>
+                <!-- Opcional: substitua pelo seu perfil do LinkedIn quando desejar -->
+                <a
+                  href="https://linkedin.com/in/SEU-PERFIL"
+                  class="contact-row"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="contact-row-left">
+                    <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+                    <span>
+                      <small>LINKEDIN</small>
+                      <strong>Pedro Henrique Pereira Damacena</strong>
+                    </span>
+                  </span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-header">
+              <i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>
+              <span>ENVIAR MENSAGEM DIRETA</span>
+            </div>
+
+            <div class="form-field">
+              <label for="nome">Seu nome</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Ex.: Maria Oliveira"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="email">Seu e-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="voce@exemplo.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                placeholder="Conte sobre seu projeto, ideia ou oportunidade..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Preparar E-mail</span>
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+            </button>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <p>&copy; 2026 Pedro Henrique Pereira Damacena.</p>
+        <p class="footer-sub">IFTM — Análise e Desenvolvimento de Sistemas · Desenvolvido em HTML5 &amp; CSS3 puros.</p>
+      </div>
+
+      <a href="#topo" class="back-to-top" aria-label="Voltar ao topo da página">
+        <span>Topo</span>
+        <i class="ph ph-arrow-up" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- JavaScript Leve (Menu Mobile, Contraste Escuro/Claro e Revelação Suave) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
