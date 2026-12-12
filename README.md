@@ -1,47 +1,83 @@
-# Portfólio Pessoal — Pedro Henrique Pereira Damacena
+# Pedro Henrique Pereira Damacena — Portfólio
 
-Site de portfólio pessoal responsivo em estilo **Editorial / Minimalista** (fundo preto `#000000` e elementos em branco `#FFFFFF`), desenvolvido manualmente com **HTML5 semântico**, **CSS3 puro** (sem frameworks) e **JavaScript leve** para o curso de **Análise e Desenvolvimento de Sistemas (IFTM — Campus Paracatu)**.
+> Portfólio pessoal em estilo **Editorial / Minimalista** (monocromático preto e branco), construído manualmente com **HTML5 semântico**, **CSS3 puro** e **JavaScript leve**.
 
-## Estrutura do Projeto
+[![Site Online](https://img.shields.io/badge/GitHub%20Pages-Online-000000?style=flat-square&logo=github)](https://phxx01.github.io/portfolio-pedro/)
+[![HTML5](https://img.shields.io/badge/HTML5-Sem%C3%A2ntico-000000?style=flat-square&logo=html5&logoColor=white)](index.html)
+[![CSS3](https://img.shields.io/badge/CSS3-Puro-000000?style=flat-square&logo=css3&logoColor=white)](css/style.css)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-000000?style=flat-square&logo=javascript&logoColor=white)](js/main.js)
+[![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-000000?style=flat-square)](LICENSE)
+
+**Acesse o site publicado:** https://phxx01.github.io/portfolio-pedro/
+
+---
+
+## Sobre o Projeto
+
+Desenvolvido sem o uso de frameworks CSS (sem Bootstrap ou Tailwind), o portfólio adota uma identidade visual de alto contraste — fundo preto absoluto (`#000000`) com tipografia e elementos em branco (`#FFFFFF`) — destacando projetos e competências voltados para **Banco de Dados**, **Estruturas de Dados** e **Desenvolvimento Back-End**.
+
+### Destaques Técnicos
+
+- **HTML5 Semântico:** uso estruturado de `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<blockquote>` e `<footer>`, além de atributos de acessibilidade (`aria-label`, `alt` descritivo e link *skip-to-content*).
+- **CSS3 Manual:** variáveis em `:root`, **CSS Grid** e **Flexbox**, *Media Queries* responsivas sem rolagem horizontal, `object-fit: cover` nas imagens, `transition` em interações (`:hover` / `:focus-visible`) e animações com `@keyframes`.
+- **Tipografia & Ícones:** combinação de *Instrument Serif*, *Inter* e *JetBrains Mono* (Google Fonts) com ícones vetoriais **Phosphor Icons**.
+- **JavaScript Leve:** menu responsivo para dispositivos móveis, alternância de contraste (modo escuro padrão / modo claro), destaque dinâmico da seção ativa na navegação e revelação suave ao rolar a página.
+
+---
+
+## Seções
+
+| Seção | Conteúdo |
+| :--- | :--- |
+| **Início** | Apresentação principal, foto de perfil, área de foco e chamadas para ação. |
+| **Sobre Mim** | Trajetória acadêmica em Análise e Desenvolvimento de Sistemas (IFTM) e objetivos profissionais. |
+| **Habilidades** | Stack organizada por área: Banco de Dados, Estruturas & Back-End, Desenvolvimento Web e Ferramentas. |
+| **Projetos** | Status atual e vitrine dos trabalhos **TechStore (JDBC + Threads)** e **Painel Interativo Real-Time (Node.js + Socket.IO)**. |
+| **Contato** | Links diretos para E-mail, Instagram e GitHub, além de formulário de contato estilizado. |
+
+---
+
+## Estrutura de Arquivos
 
 ```text
 portfolio-pedro/
-├── index.html                 # Página principal (HTML5 semântico)
+├── index.html                  # Estrutura principal da página
 ├── css/
-│   └── style.css              # Folha de estilos manual (:root, Grid, Flexbox, animações)
+│   └── style.css               # Estilos manuais, variáveis :root, responsividade e animações
 ├── js/
-│   └── main.js                # Menu mobile, alternância de tema e navegação ativa
+│   └── main.js                 # Menu mobile, tema claro/escuro e interações leves
 ├── img/
-│   ├── foto-pedro.webp        # Foto de perfil
-│   ├── projeto-techstore.jpg  # Projeto — TechStore (JDBC + Threads)
-│   └── projeto-realtime.jpg   # Projeto — Painel Interativo Real-Time (Socket.IO)
+│   ├── foto-pedro.webp         # Foto de perfil
+│   ├── projeto-techstore.jpg   # Visual do projeto TechStore (JDBC + Threads)
+│   └── projeto-realtime.jpg    # Visual do projeto Painel Real-Time (Socket.IO)
+├── LICENSE
 └── README.md
 ```
 
-## Requisitos Atendidos
+---
 
-- **Semântica HTML5**: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<blockquote>`, `<footer>`.
-- **Imagens com `alt` descritivo e `object-fit: cover`**: todas com nomes em minúsculas na pasta `img/` (compatível com servidores Linux / GitHub Pages).
-- **Ícones Vetoriais**: biblioteca **Phosphor Icons** via CDN em botões, habilidades, projetos e redes sociais.
-- **CSS3 Manual**: zero frameworks CSS; uso de variáveis `:root`, CSS Grid, Flexbox, Media Queries, `transition` em `:hover`/`:focus-visible` e `@keyframes`.
-- **Responsividade**: testado em desktop (`1440px`) e mobile (`390px`) sem barra de rolagem horizontal.
+## Como Executar Localmente
 
-## Como Personalizar Foto e Link do GitHub
+Clone o repositório e abra o arquivo `index.html` diretamente no navegador ou utilize um servidor estático local:
 
-1. **Trocar a foto de perfil**:
-   - Salve sua foto na pasta `img/` com o nome `avatar-pedro.jpg` (substituindo o arquivo atual, mantendo tudo em minúsculas), **ou** salve com outro nome (ex.: `foto-pedro.jpg`) e atualize o `src` no `index.html`.
-2. **Adicionar seu GitHub (e LinkedIn)**:
-   - No `index.html`, procure por `SEU-USUARIO` e substitua pelo seu nome de usuário do GitHub.
-   - Opcionalmente, atualize também o link do LinkedIn (`SEU-PERFIL`) e os links dos repositórios nos cards de projetos.
+```bash
+git clone https://github.com/phxx01/portfolio-pedro.git
+cd portfolio-pedro
+```
 
-## Como Publicar no GitHub Pages (Gratuito)
+```bash
+# Exemplo com Python
+python -m http.server 8080
+```
 
-1. Crie um repositório **Público** no GitHub (por exemplo, `portfolio-pedro`).
-2. Na pasta do projeto, conecte e envie os arquivos:
-   ```bash
-   git remote add origin https://github.com/phxx01/portfolio-pedro.git
-   git push -u origin main
-   ```
-3. No GitHub, acesse **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**, escolha a branch `main` e a pasta `/ (root)`, e clique em **Save**.
-5. Aguarde cerca de 1 minuto e teste a URL gerada (`https://phxx01.github.io/portfolio-pedro/`) em uma **janela anônima**.
+Depois acesse `http://localhost:8080`.
+
+---
+
+## Autor
+
+**Pedro Henrique Pereira Damacena**
+
+- **GitHub:** [github.com/phxx01](https://github.com/phxx01)
+- **Instagram:** [@ph._pereira](https://instagram.com/ph._pereira)
+- **E-mail:** [pedrohpereirad@gmail.com](mailto:pedrohpereirad@gmail.com)
