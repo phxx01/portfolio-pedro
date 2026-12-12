@@ -807,8 +807,37 @@ textarea {
 }
 
 /* ==========================================================================
-   03. PORTFÓLIO (PROJETOS)
+   PROJETOS
    ========================================================================== */
+
+.projects-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  border: 1px solid var(--border);
+  background-color: var(--bg-elevated);
+}
+
+.projects-status i {
+  font-size: 1.35rem;
+  color: var(--fg);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.projects-status strong {
+  display: block;
+  font-weight: 500;
+  color: var(--fg);
+  margin-bottom: 0.2rem;
+}
+
+.projects-status p {
+  font-size: 0.92rem;
+  color: var(--fg-muted);
+}
 
 .projects-grid {
   display: grid;
@@ -832,23 +861,17 @@ textarea {
 .project-topbar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.9rem 1.25rem;
+  justify-content: flex-start;
+  padding: 0.85rem 1.25rem;
   border-bottom: 1px solid var(--border);
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.12em;
 }
 
-.project-num {
-  color: var(--fg);
-  font-weight: 500;
-}
-
 .project-category {
   color: var(--fg-subtle);
-  text-align: right;
+  text-align: left;
 }
 
 .project-media {
